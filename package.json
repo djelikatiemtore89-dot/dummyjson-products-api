@@ -1,0 +1,32 @@
+{
+  "name": "dummyjson-products-api",
+  "version": "1.0.0",
+  "description": "API Express exposant les produits DummyJSON stockés dans MongoDB, avec un cache Redis basé sur l'URL.",
+  "private": true,
+  "type": "module",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=22.24.0"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test --test-concurrency=1"
+  },
+  "keywords": [
+    "express",
+    "mongodb",
+    "redis",
+    "cache",
+    "dummyjson"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.3.0",
+    "mongodb": "^8.0.0",
+    "redis": "^6.4.0"
+  },
+  "devDependencies": {
+    "supertest": "^7.3.2"
+  }
+}
